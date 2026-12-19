@@ -5,12 +5,20 @@
     <link>https://pudasainimohan.com.np/gallery/</link>
       <atom:link href="https://pudasainimohan.com.np/gallery/index.xml" rel="self" type="application/rss+xml" />
     <description>Photo Gallery</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>Copyright © 2026 Mohan Pudasaini </copyright><lastBuildDate>Mon, 02 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>Copyright © 2026 Mohan Pudasaini </copyright><lastBuildDate>Mon, 23 Nov 2026 00:00:00 +0000</lastBuildDate>
     <image>
       <url>https://pudasainimohan.com.np/img/og-card.jpg</url>
       <title>Photo Gallery</title>
       <link>https://pudasainimohan.com.np/gallery/</link>
     </image>
+    
+    <item>
+      <title>WCO National Workshop on Data Analytics for Tanzania Customs, Dar es Salaam (2026)</title>
+      <link>https://pudasainimohan.com.np/gallery/wco-data-analytics-workshop-dar-es-salaam-tanzania-2026/</link>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://pudasainimohan.com.np/gallery/wco-data-analytics-workshop-dar-es-salaam-tanzania-2026/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>WCO National Workshop on Data Analytics for Cuba Customs, Havana (2026)</title>

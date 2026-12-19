@@ -5,12 +5,25 @@
     <link>https://pudasainimohan.com.np/tag/customs/</link>
       <atom:link href="https://pudasainimohan.com.np/tag/customs/index.xml" rel="self" type="application/rss+xml" />
     <description>Customs</description>
-    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>Copyright © 2026 Mohan Pudasaini </copyright><lastBuildDate>Mon, 02 Nov 2026 10:00:00 +0000</lastBuildDate>
+    <generator>Source Themes Academic (https://sourcethemes.com/academic/)</generator><language>en-us</language><copyright>Copyright © 2026 Mohan Pudasaini </copyright><lastBuildDate>Mon, 23 Nov 2026 10:00:00 +0000</lastBuildDate>
     <image>
       <url>https://pudasainimohan.com.np/img/og-card.jpg</url>
       <title>Customs</title>
       <link>https://pudasainimohan.com.np/tag/customs/</link>
     </image>
+    
+    <item>
+      <title>WCO National Workshop on Data Analytics for Tanzania Customs</title>
+      <link>https://pudasainimohan.com.np/talk/2026-tanzania/</link>
+      <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
+      <guid>https://pudasainimohan.com.np/talk/2026-tanzania/</guid>
+      <description>&lt;p&gt;The WCO BACUDA Project conducted a &lt;strong&gt;National Workshop on Data Analytics&lt;/strong&gt; for the &lt;strong&gt;Tanzania Revenue Authority (TRA)&lt;/strong&gt; in &lt;strong&gt;Dar es Salaam from 23 to 27 November 2026&lt;/strong&gt;. I took part as Co-facilitator and a member of the WCO Secretariat facilitation team.&lt;/p&gt;
+&lt;p&gt;The programme brought together 25 TRA officials and covered artificial intelligence concepts, data quality and governance, generative AI applications in Customs, and practical use cases. Participants also assessed the TRA&amp;rsquo;s AI and machine learning readiness and developed a draft implementation roadmap.&lt;/p&gt;
+&lt;p&gt;More information is available on the 
+&lt;a href=&#34;https://bacuda.wcoomd.org/2026/11/27/national-workshop-on-data-analytics-for-tanzania-customs/&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;WCO BACUDA Project website&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;&lt;img src=&#34;group_photo.jpeg&#34; alt=&#34;Group photo from the WCO National Workshop on Data Analytics for Tanzania Customs&#34; loading=&#34;lazy&#34;&gt;&lt;/p&gt;
+</description>
+    </item>
     
     <item>
       <title>WCO National Workshop on Data Analytics for Cuba Customs</title>
